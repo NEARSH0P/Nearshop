@@ -3,9 +3,8 @@ import Navbar from "@/components/landing/Navbar";
 export default function Home() {
   return (
     <>
-    <Navbar />
-    <main>{/* aquí irá el Hero */}</main>
-  </>
+      <Navbar />
+      <main>{/* aquí irá el Hero */}</main>
+    </>
   );
 }
-
