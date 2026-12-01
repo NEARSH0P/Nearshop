@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, type ComponentProps } from "react";
-import { Input } from "./input";
+import { Input } from "./Input";
 
 type PasswordInputProps = Omit<ComponentProps<typeof Input>, "type" | "accion">;
 
@@ -18,7 +18,7 @@ export function PasswordInput(props: PasswordInputProps) {
           onClick={() => setVisible((v) => !v)}
           aria-label="Mostrar contraseña"
           aria-pressed={visible}
-          className="rounded-sm p-1 text-texto-suave hover:text-texto focus-visible:outline-2 focus-visible:outline-primario"
+          className="text-texto-suave hover:text-texto focus-visible:outline-primario rounded-sm p-1 focus-visible:outline-2"
         >
           <svg
             aria-hidden="true"
