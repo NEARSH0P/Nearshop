@@ -16,3 +16,21 @@ export function IconoTienda({ className }: IconoProps) {
     </svg>
   );
 }
+
+export function IconoLupa({ className }: IconoProps) {
+  return (
+    <svg
+      viewBox="0 0 18 18"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth={1.7}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+      className={className}
+    >
+      <path d="M12.75 7.875C12.75 10.5674 10.5674 12.75 7.875 12.75C5.18261 12.75 3 10.5674 3 7.875C3 5.18261 5.18261 3 7.875 3C10.5674 3 12.75 5.18261 12.75 7.875Z" />
+      <path d="M12 12L15.75 15.75" />
+    </svg>
+  );
+}

@@ -14,7 +14,7 @@ export function Alert({ tipo, children }: AlertProps) {
   return (
     <div
       role={tipo === "error" ? "alert" : "status"}
-      className={`w-full rounded-md border bg-superficie px-4 py-3 text-sm ${estilos[tipo]}`}
+      className={`bg-superficie w-full rounded-md border px-4 py-3 text-sm ${estilos[tipo]}`}
     >
       {children}
     </div>

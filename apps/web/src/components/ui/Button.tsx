@@ -24,7 +24,7 @@ export function Button({
       type={type}
       disabled={disabled || cargando}
       aria-busy={cargando || undefined}
-      className={`inline-flex w-full items-center justify-center gap-2 rounded-md px-4 py-3 text-base font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primario disabled:cursor-not-allowed disabled:opacity-60 ${variantes[variant]} ${className}`}
+      className={`focus-visible:outline-primario inline-flex w-full items-center justify-center gap-2 rounded-md px-4 py-3 text-base font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 disabled:cursor-not-allowed disabled:opacity-60 ${variantes[variant]} ${className}`}
       {...props}
     >
       {cargando && (
