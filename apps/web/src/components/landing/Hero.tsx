@@ -2,23 +2,25 @@ import { IconoLupa } from "@/components/icons";
 
 export default function Hero() {
   return (
-    <section id="inicio" className="mx-7 mt-8 flex flex-col items-center text-center">
-      <p className="bg-superficie-alta text-primario rounded-full px-3 py-1 text-xs font-semibold">
-        ● TU BARRIO, A UN CLIC
-      </p>
+    <section
+      id="inicio"
+      className="mx-auto mt-12 flex w-full max-w-6xl flex-col items-center px-7 text-center md:mt-28"
+    >
+      <p className="text-primario text-sm font-semibold">Tu barrio, a un clic</p>
 
-      <h1 className="mt-3 text-3xl font-bold">
-        Encuentra productos y<br />
-        negocios cerca de ti
+      <h1 className="mt-3 max-w-2xl text-3xl font-semibold text-balance md:text-5xl md:tracking-tight">
+        Encuentra productos y negocios cerca de ti
       </h1>
 
-      <p className="text-texto-suave mt-2 text-sm">Compra cerca. Conecta con tu comunidad.</p>
+      <p className="text-texto-suave mt-3 text-base text-balance md:text-lg">
+        Compra cerca. Conecta con tu comunidad.
+      </p>
 
       <form
         role="search"
-        className="bg-superficie border-borde focus-within:border-primario mt-4 flex w-full max-w-[412px] items-center gap-2 rounded-md border py-1.5 pr-1.5 pl-3 shadow"
+        className="bg-superficie border-borde focus-within:border-primario mt-8 flex w-full max-w-md items-center gap-2 rounded-md border py-1.5 pr-1.5 pl-4 transition-colors md:max-w-2xl"
       >
-        <IconoLupa className="text-primario size-[18px] shrink-0" />
+        <IconoLupa className="text-texto-suave size-4.5 shrink-0" />
 
         <label htmlFor="buscar" className="sr-only">
           Buscar productos o negocios
@@ -26,13 +28,13 @@ export default function Hero() {
         <input
           id="buscar"
           type="search"
-          placeholder="¿Qué estás buscando?"
-          className="text-texto placeholder:text-texto-suave min-w-0 flex-1 bg-transparent text-sm outline-none"
+          placeholder="Busca producto o tienda"
+          className="text-texto placeholder:text-texto-suave min-w-0 flex-1 bg-transparent text-base outline-none"
         />
 
         <button
           type="submit"
-          className="bg-primario text-fondo hover:bg-primario-claro shrink-0 rounded-sm px-6 py-1.5 text-xs font-semibold"
+          className="bg-primario text-fondo hover:bg-primario-claro shrink-0 rounded-sm px-5 py-2 text-sm font-semibold transition-colors"
         >
           Buscar
         </button>

@@ -28,6 +28,12 @@
   --text-3xl: 30px;
   --text-3xl--line-height: 1.4;
 
+  /* Escritorio (no están en Figma: escalan los de arriba) */
+  --text-lg: 18px;
+  --text-lg--line-height: 1.45;
+  --text-5xl: 48px;
+  --text-5xl--line-height: 1.2;
+
   /* Pesos (Figma) */
   --font-weight-*: initial;
   --font-weight-normal: 400;
