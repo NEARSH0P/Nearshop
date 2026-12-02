@@ -2,7 +2,7 @@
 
 import { cookies } from 'next/headers';
 import { redirect } from 'next/navigation';
-import { buscarUsuarioPorRol } from '@/lib/mock/usuarios';
+import { buscarUsuarioPorRol, type Rol } from '@/lib/mock/usuarios';
 
 const COOKIE_SESION = 'nearshop_rol';
 
@@ -26,4 +26,15 @@ export async function cerrarSesion() {
 export async function obtenerUsuario() {
     const almacen = await cookies();
     return buscarUsuarioPorRol(almacen.get(COOKIE_SESION)?.value);
+}
+
+export async function exigirRol(rol: Rol) {
+    const usuario = await obtenerUsuario();
+    if (!usuario) {
+        redirect('/login');
+    }
+    if (usuario.rol !== rol) {
+        redirect(`/${usuario.rol}`);
+    }
+    return usuario;
 }
