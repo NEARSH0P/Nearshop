@@ -245,9 +245,6 @@ importers:
 
   apps/web:
     dependencies:
-      '@tabler/icons-react':
-        specifier: ^3.54.0
-        version: 3.54.0(react@19.3.0)
       lucide-react:
         specifier: ^1.84.0
         version: 1.84.0(@types/react@19.3.0)(react@19.3.0)
@@ -689,14 +686,6 @@ packages:
 
   '@swc/helpers@0.5.23':
     resolution: {integrity: sha512-5lSsMOTXURePglDfvuAQUqkGek9Hg2kksOYay2m0+XR++b2NWYL/4sWyuvVBIs8oKnJaxkdi9whaL/sqN13afw==}
-
-  '@tabler/icons-react@3.54.0':
-    resolution: {integrity: sha512-KK6d4X2kBMma9IQ3MpVM6tTw/va3Zq0m1sG4ZvjnlhBNY8oQ9Slx8DmYf9AQbrG2B4f27LlR4tLM1T0sKopeHA==}
-    peerDependencies:
-      react: '>= 16'
-
-  '@tabler/icons@3.54.0':
-    resolution: {integrity: sha512-Qak+rt5Q89k2fa5yQOE8IulUDoUJneuzEHMJ3NOQf5mvSnmlCY5xARiCi60ba4Doxqv+KbYOhzWtCauehEitBA==}
 
   '@tailwindcss/node@4.3.3':
     resolution: {integrity: sha512-/T8IKEsf9VTU6tLjgC7+sv2mOPtQxzE2jMw7u4Tt40Tx+QSZxpzh95/H6cMKoja9XuW7iMdLJYBB0o9G1CaAgg==}
@@ -2674,13 +2663,6 @@ snapshots:
   '@swc/helpers@0.5.23':
     dependencies:
       tslib: 2.9.1
-
-  '@tabler/icons-react@3.54.0(react@19.3.0)':
-    dependencies:
-      '@tabler/icons': 3.54.0
-      react: 19.3.0
-
-  '@tabler/icons@3.54.0': {}
 
   '@tailwindcss/node@4.3.3':
     dependencies:
