@@ -21,9 +21,17 @@ export default function LoginPage() {
         ))}
       </div>
 
-      <Link href="/" className="text-primario text-sm hover:underline">
-        Volver al inicio
-      </Link>
+            <div className="flex flex-col gap-2 text-sm">
+        <Link href="/registro" className="text-primario hover:underline">
+          ¿No tienes cuenta? Regístrate
+        </Link>
+        <Link href="/recuperar" className="text-primario hover:underline">
+          ¿Olvidaste tu contraseña?
+        </Link>
+        <Link href="/" className="text-texto-suave hover:underline">
+          Volver al inicio
+        </Link>
+      </div>
     </main>
     );
 }
