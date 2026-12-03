@@ -2,20 +2,41 @@
 
 import { cookies } from 'next/headers';
 import { redirect } from 'next/navigation';
-import { buscarUsuarioPorRol, type Rol } from '@/lib/mock/usuarios';
+import { buscarUsuarioPorCorreo, buscarUsuarioPorRol, type Rol } from '@/lib/mock/usuarios';
 
 const COOKIE_SESION = 'nearshop_rol';
 
-export async function iniciarSesion( rol: string ) {
-    const usuario = buscarUsuarioPorRol(rol);
+export async function iniciarSesion(formulario: FormData) {
+    const correo = formulario.get('correo');
+    const usuario = typeof correo === 'string' ? buscarUsuarioPorCorreo(correo) : undefined;
     if (!usuario) {
-        redirect('/login');
+        redirect('/login?error=correo');
+    }
+    if (usuario.rol === 'admin') {
+        redirect('/login?error=rol');
     }
 
-    const almacen = await cookies();
-    almacen.set(COOKIE_SESION, usuario.rol, { httpOnly: true, sameSite: 'lax', path: '/' });
-    redirect(`/${usuario.rol}`);
+    await guardarSesion(usuario.rol);
+}
+
+export async function iniciarSesionAdmin(formulario: FormData) {
+    const correo = formulario.get('correo');
+    const usuario = typeof correo === 'string' ? buscarUsuarioPorCorreo(correo) : undefined;
+    if (!usuario) {
+        redirect('/admin_login?error=correo');
     }
+    if (usuario.rol !== 'admin') {
+        redirect('/admin_login?error=rol');
+    }
+
+    await guardarSesion(usuario.rol);
+}
+
+async function guardarSesion(rol: Rol) {
+    const almacen = await cookies();
+    almacen.set(COOKIE_SESION, rol, { httpOnly: true, sameSite: 'lax', path: '/' });
+    redirect(`/${rol}`);
+}
 
 export async function cerrarSesion() {
     const almacen = await cookies();
