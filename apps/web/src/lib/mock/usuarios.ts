@@ -16,3 +16,8 @@ export const usuarios: Usuario[] = [
 export function buscarUsuarioPorRol(rol: string | undefined) {
   return usuarios.find((usuario) => usuario.rol === rol);
 }
+
+export function buscarUsuarioPorCorreo(correo: string) {
+  const correoNormalizado = correo.trim().toLowerCase();
+  return usuarios.find((usuario) => usuario.correo.toLowerCase() === correoNormalizado);
+}
