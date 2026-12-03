@@ -1,5 +1,7 @@
+
 "use client";
-import { IconoTienda } from "@/components/icons";
+
+import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
@@ -17,6 +19,7 @@ const estiloEnlace =
 
 export default function Navbar() {
   const [abierto, setAbierto] = useState(false);
+
   return (
     <nav
       className="sticky top-4 z-50 mx-auto mt-4 w-full max-w-6xl px-7"
@@ -25,16 +28,24 @@ export default function Navbar() {
       }}
     >
       <div className="bg-superficie border-borde flex items-center justify-between rounded-md border px-4 py-2.5">
-        {/* Hijo 1 de la barra: el logo (va a la izquierda) */}
+
+        {/* LOGO COMPLETO DE NEARSHOP */}
         <Link
           href="/"
-          className="focus-visible:outline-primario flex items-center gap-2 rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4"
+          aria-label="Nearshop, ir al inicio"
+          className="flex shrink-0 items-center rounded-sm"
         >
-          <IconoTienda className="text-primario size-6" />
-          <span className="text-lg font-semibold">NearShop</span>
+          <Image
+            src="/logo_Nearshop.jpeg"
+            alt="Logo de Nearshop"
+            width={180}
+            height={120}
+            priority
+            className="h-14 w-auto object-contain"
+          />
         </Link>
 
-        {/* Hijo 2 de la barra: enlaces + botones (va a la derecha) */}
+        {/* ENLACES Y BOTONES */}
         <div className="hidden items-center gap-6 lg:flex">
           <ul className="flex gap-6">
             {enlaces.map((enlace) => (
@@ -52,6 +63,7 @@ export default function Navbar() {
             <Link href="/login" className={estiloEnlace}>
               Iniciar sesión
             </Link>
+
             <Link
               href="/registro"
               className="bg-primario text-fondo hover:bg-primario-claro focus-visible:outline-primario rounded-sm px-4 py-2 text-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 xl:text-base"
@@ -61,7 +73,7 @@ export default function Navbar() {
           </div>
         </div>
 
-        {/* Hijo 3 de la barra: botón hamburguesa (va a la derecha) */}
+        {/* MENÚ MÓVIL */}
         <button
           type="button"
           onClick={() => setAbierto(!abierto)}
@@ -73,6 +85,7 @@ export default function Navbar() {
           {abierto ? <X className="size-6" /> : <Menu className="size-6" />}
         </button>
       </div>
+
       {abierto && (
         <div
           id="menu-movil"
@@ -81,7 +94,11 @@ export default function Navbar() {
           <ul className="flex flex-col gap-3">
             {enlaces.map((enlace) => (
               <li key={enlace.href}>
-                <a onClick={() => setAbierto(false)} href={enlace.href} className={estiloEnlace}>
+                <a
+                  onClick={() => setAbierto(false)}
+                  href={enlace.href}
+                  className={estiloEnlace}
+                >
                   {enlace.texto}
                 </a>
               </li>
@@ -89,9 +106,14 @@ export default function Navbar() {
           </ul>
 
           <div className="border-borde mt-4 flex flex-col gap-3 border-t pt-4">
-            <Link onClick={() => setAbierto(false)} href="/login" className={estiloEnlace}>
+            <Link
+              onClick={() => setAbierto(false)}
+              href="/login"
+              className={estiloEnlace}
+            >
               Iniciar sesión
             </Link>
+
             <Link
               onClick={() => setAbierto(false)}
               href="/registro"

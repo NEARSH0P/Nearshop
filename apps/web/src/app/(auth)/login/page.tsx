@@ -1,6 +1,16 @@
+
+import type { Metadata } from "next";
 import { iniciarSesion } from "@/lib/sesion";
 import { Button } from "@/components/ui/Button";
 import Link from "next/link";
+
+export const metadata: Metadata = {
+  title: "Iniciar sesión",
+  description:
+    "Inicia sesión en Nearshop para descubrir comercios y productos cercanos.",
+};
+
+export const instant = false;
 
 export default async function LoginPage({
   searchParams,
@@ -13,7 +23,9 @@ export default async function LoginPage({
     <div className="flex flex-col gap-6">
       <div className="flex flex-col gap-2">
         <h1 className="text-2xl font-semibold">Que bueno verte de nuevo</h1>
-        <p className="text-texto-suave text-sm">Inicia sesion y sigue descubriendo lo que esta cerca de ti.</p>
+        <p className="text-texto-suave text-sm">
+          Inicia sesion y sigue descubriendo lo que esta cerca de ti.
+        </p>
       </div>
 
       {error === "correo" && (
@@ -38,7 +50,7 @@ export default async function LoginPage({
         />
         <Button type="submit">Iniciar sesión</Button>
       </form>
-    
+
       <div className="flex flex-col gap-2 text-sm">
         <Link
           href="/registro"
@@ -48,7 +60,7 @@ export default async function LoginPage({
         </Link>
         <Link
           href="/recuperar"
-                    className="text-primario focus-visible:outline-primario self-start rounded-sm hover:underline focus-visible:outline-2 focus-visible:outline-offset-2"
+          className="text-primario focus-visible:outline-primario self-start rounded-sm hover:underline focus-visible:outline-2 focus-visible:outline-offset-2"
         >
           ¿Olvidaste tu contraseña?
         </Link>
