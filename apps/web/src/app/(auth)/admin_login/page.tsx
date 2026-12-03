@@ -1,5 +1,6 @@
 import { iniciarSesionAdmin } from "@/lib/sesion";
 import { Button } from "@/components/ui/Button";
+import { Alert } from "@/components/ui/Alert";
 import Link from "next/link";
 
 export const instant = false;
@@ -19,14 +20,10 @@ export default async function LoginPage({
       </div>
 
       {error === "correo" && (
-        <p role="alert" className="text-sm text-red-600">
-          No encontramos una cuenta asociada a ese correo.
-        </p>
+        <Alert tipo="error">No encontramos una cuenta asociada a ese correo.</Alert>
       )}
       {error === "rol" && (
-        <p role="alert" className="text-sm text-red-600">
-          Esta cuenta no tiene permisos de administrador.
-        </p>
+        <Alert tipo="error">Esta cuenta no tiene permisos de administrador.</Alert>
       )}
 
       <form action={iniciarSesionAdmin} className="flex flex-col gap-6">

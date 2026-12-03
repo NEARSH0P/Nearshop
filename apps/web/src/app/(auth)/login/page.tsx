@@ -1,5 +1,6 @@
 import { iniciarSesion } from "@/lib/sesion";
 import { Button } from "@/components/ui/Button";
+import { Alert } from "@/components/ui/Alert";
 import Link from "next/link";
 
 export const instant = false;
@@ -14,21 +15,19 @@ export default async function LoginPage({
   return (
     <div className="flex flex-col gap-6">
       <div className="flex flex-col gap-2">
-        <h1 className="text-2xl font-semibold">Que bueno verte de nuevo</h1>
+        <h1 className="text-2xl font-semibold">Qué bueno verte de nuevo</h1>
         <p className="text-texto-suave text-sm">
-          Inicia sesion y sigue descubriendo lo que esta cerca de ti.
+          Inicia sesión y sigue descubriendo lo que está cerca de ti.
         </p>
       </div>
 
       {error === "correo" && (
-        <p role="alert" className="text-sm text-red-600">
-          No encontramos una cuenta asociada a ese correo.
-        </p>
+        <Alert tipo="error">No encontramos una cuenta asociada a ese correo.</Alert>
       )}
       {error === "rol" && (
-        <p role="alert" className="text-sm text-red-600">
+        <Alert tipo="error">
           Esta cuenta es de administrador. Usa el acceso de administración.
-        </p>
+        </Alert>
       )}
 
       <form action={iniciarSesion} className="flex flex-col gap-6">
