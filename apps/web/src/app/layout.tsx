@@ -8,7 +8,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Nearshop",
+  title: "NearShop",
   description: "Encuentra comercios cercanos que tienen el producto que buscas.",
 };
 

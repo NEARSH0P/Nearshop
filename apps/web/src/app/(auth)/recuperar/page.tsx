@@ -5,7 +5,6 @@ import { useEffect, useRef, useState } from "react";
 import { Input } from "@/components/ui/Input";
 import { Button } from "@/components/ui/Button";
 import { Alert } from "@/components/ui/Alert";
-import { IconoTienda } from "@/components/icons";
 
 export default function RecuperarPage() {
   const [correo, setCorreo] = useState("");
@@ -42,14 +41,7 @@ export default function RecuperarPage() {
   }
 
   return (
-    <main className="mx-auto flex w-full max-w-sm flex-1 flex-col justify-center gap-6 px-4 py-12">
-      <Link
-        href="/"
-        className="focus-visible:outline-primario flex items-center gap-2 self-start rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4"
-      >
-        <IconoTienda className="text-primario size-6" />
-        <span className="text-lg font-semibold">NearShop</span>
-      </Link>
+    <div className="flex flex-col gap-6">
       <div className="flex flex-col gap-2">
         <h1 className="text-2xl font-semibold">Recuperar contraseña</h1>
         <p className="text-texto-suave text-sm">
@@ -97,6 +89,6 @@ export default function RecuperarPage() {
       <Link href="/login" className="text-primario self-start py-3 text-sm hover:underline">
         Volver a iniciar sesión
       </Link>
-    </main>
+    </div>
   );
 }
