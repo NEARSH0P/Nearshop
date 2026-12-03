@@ -6,7 +6,7 @@ import { Menu, X } from "lucide-react";
 
 const enlaces = [
   { href: "#servicios", texto: "Servicios" },
-  { href: "#dequetrata", texto: "De qué trata" },
+  { href: "#comofunciona", texto: "Como funciona" },
   { href: "#eligenos", texto: "Por qué elegirnos" },
   { href: "#suscripciones", texto: "Suscripciones" },
   { href: "#contacto", texto: "Contacto" },
