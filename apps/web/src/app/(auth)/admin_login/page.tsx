@@ -2,6 +2,8 @@ import { iniciarSesionAdmin } from "@/lib/sesion";
 import { Button } from "@/components/ui/Button";
 import Link from "next/link";
 
+export const instant = false;
+
 export default async function LoginPage({
   searchParams,
 }: {
@@ -33,16 +35,16 @@ export default async function LoginPage({
           name="correo"
           placeholder="Correo electrónico"
           required
-          className="rounded-md border border-borde bg-superficie px-3 py-2 text-texto placeholder:text-texto-suave focus:outline-none focus:ring-2 focus:ring-primario focus:ring-offset-1"
+          className="border-borde bg-superficie text-texto placeholder:text-texto-suave focus:ring-primario rounded-md border px-3 py-2 focus:ring-2 focus:ring-offset-1 focus:outline-none"
         />
         <input
           type="password"
           name="contrasena"
           placeholder="Contraseña"
-          className="rounded-md border border-borde bg-superficie px-3 py-2 text-texto placeholder:text-texto-suave focus:outline-none focus:ring-2 focus:ring-primario focus:ring-offset-1"
+          className="border-borde bg-superficie text-texto placeholder:text-texto-suave focus:ring-primario rounded-md border px-3 py-2 focus:ring-2 focus:ring-offset-1 focus:outline-none"
         />
         <Button type="submit">Iniciar sesión</Button>
       </form>
-      </div>
-      );
-    }
+    </div>
+  );
+}
