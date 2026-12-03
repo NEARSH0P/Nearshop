@@ -8,7 +8,7 @@ export default function SeccionComponente() {
         <div className="mb-12 gap-4 text-center">
           <h2 className="text-3xl font-semibold md:text-5xl">El problema y la solución</h2>
           <p className="text-texto-suave mt-2">
-            Nearshop te dice qué tienda cerca de ti tiene lo que buscas, antes de que salgas de
+            NearShop te dice qué tienda cerca de ti tiene lo que buscas, antes de que salgas de
             casa.
           </p>
         </div>

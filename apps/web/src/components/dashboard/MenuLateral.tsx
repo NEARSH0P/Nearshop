@@ -1,23 +1,23 @@
-'use client';
-import Link from 'next/link';
-import { usePathname } from 'next/navigation';
-import { useState } from 'react';
-import { Menu, X } from 'lucide-react';
-import { Rol } from '@/lib/mock/usuarios';
+"use client";
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { useState } from "react";
+import { Menu, X } from "lucide-react";
+import { Rol } from "@/lib/mock/usuarios";
 
 type Enlace = { href: string; texto: string };
 
 //Aqui se agregan los enlaces de cada dashboard segun el rol del usuario
 const menus: Record<Rol, Enlace[]> = {
-    admin: [{ href: '/admin', texto: 'Inicio' }],
-    cliente: [{ href: '/cliente', texto: 'Inicio' }],
-    empresa: [{ href: '/empresa', texto: 'Inicio' }]
+  admin: [{ href: "/admin", texto: "Inicio" }],
+  cliente: [{ href: "/cliente", texto: "Inicio" }],
+  empresa: [{ href: "/empresa", texto: "Inicio" }],
 };
 
 function EnlacesMenu({ rol, alNavegar }: { rol: Rol; alNavegar?: () => void }) {
-    const ruta = usePathname();
-    return (
-        <ul className="flex flex-col gap-1">
+  const ruta = usePathname();
+  return (
+    <ul className="flex flex-col gap-1">
       {menus[rol].map((enlace) => {
         const activo = ruta === enlace.href;
         return (
@@ -26,7 +26,7 @@ function EnlacesMenu({ rol, alNavegar }: { rol: Rol; alNavegar?: () => void }) {
               href={enlace.href}
               onClick={alNavegar}
               aria-current={activo ? "page" : undefined}
-              className={`block rounded-md px-3 py-2 text-sm transition-colors ${
+              className={`focus-visible:outline-primario block rounded-md px-3 py-2 text-sm transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 ${
                 activo
                   ? "bg-superficie-alta text-texto font-semibold"
                   : "text-texto-suave hover:bg-superficie-alta hover:text-texto"
@@ -38,12 +38,12 @@ function EnlacesMenu({ rol, alNavegar }: { rol: Rol; alNavegar?: () => void }) {
         );
       })}
     </ul>
-    );
+  );
 }
 
 export function MenuEscritorio({ rol }: { rol: Rol }) {
-    return (
-        <aside className="border-borde bg-superficie hidden w-60 shrink-0 border-r p-4 lg:block">
+  return (
+    <aside className="border-borde bg-superficie hidden w-60 shrink-0 border-r p-4 lg:block">
       <nav aria-label="Menú del panel">
         <EnlacesMenu rol={rol} />
       </nav>
@@ -51,10 +51,10 @@ export function MenuEscritorio({ rol }: { rol: Rol }) {
   );
 }
 
-export function MenuMovil ({ rol }: { rol: Rol }) {
-    const [abierto, setAbierto] = useState(false);
-    return (
-         <>
+export function MenuMovil({ rol }: { rol: Rol }) {
+  const [abierto, setAbierto] = useState(false);
+  return (
+    <>
       <button
         type="button"
         onClick={() => setAbierto(true)}

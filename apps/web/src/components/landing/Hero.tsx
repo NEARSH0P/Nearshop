@@ -28,13 +28,13 @@ export default function Hero() {
         <input
           id="buscar"
           type="search"
-          placeholder="Busca producto o tienda"
+          placeholder="Productos o tiendas"
           className="text-texto placeholder:text-texto-suave min-w-0 flex-1 bg-transparent text-base outline-none"
         />
 
         <button
           type="submit"
-          className="bg-primario text-fondo hover:bg-primario-claro shrink-0 rounded-sm px-5 py-2 text-sm font-semibold transition-colors"
+          className="bg-primario text-fondo hover:bg-primario-claro focus-visible:outline-primario shrink-0 rounded-sm px-5 py-2 text-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2"
         >
           Buscar
         </button>

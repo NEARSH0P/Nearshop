@@ -54,7 +54,7 @@ export default function Navbar() {
             </Link>
             <Link
               href="/registro"
-              className="bg-primario text-fondo hover:bg-primario-claro rounded-sm px-4 py-2 text-sm font-semibold transition-colors xl:text-base"
+              className="bg-primario text-fondo hover:bg-primario-claro focus-visible:outline-primario rounded-sm px-4 py-2 text-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 xl:text-base"
             >
               Registrarse
             </Link>
@@ -95,7 +95,7 @@ export default function Navbar() {
             <Link
               onClick={() => setAbierto(false)}
               href="/registro"
-              className="bg-primario text-fondo hover:bg-primario-claro rounded-sm px-4 py-2 text-center text-sm font-semibold"
+              className="bg-primario text-fondo hover:bg-primario-claro focus-visible:outline-primario rounded-sm px-4 py-2 text-center text-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2"
             >
               Registrarse
             </Link>
