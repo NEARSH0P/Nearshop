@@ -28,7 +28,7 @@ export default async function DashboardLayout({ children }: { children: ReactNod
         </div>
 
         <div className="flex min-w-0 items-center gap-4">
-          <div className="flex min-w-0 flex-col text-right">
+          <div className="hidden min-w-0 flex-col text-right sm:flex">
             <span className="truncate text-sm font-semibold">{usuario.nombre}</span>
             <span className="text-texto-suave text-sm capitalize">{usuario.rol}</span>
           </div>
