@@ -116,9 +116,9 @@ export default function Footer() {
 
             <button
               type="submit"
-              className="bg text-fondo hover:bg-primario mt-1 flex items-center justify-center gap-3 rounded-md px-5 py-3 font-semibold transition-colors"
+              className="bg-primario text-fondo hover:bg-primario-claro mt-1 flex items-center justify-center gap-3 rounded-md px-5 py-3 font-semibold transition-colors"
             >
-              Enviar mensaje
+              {/* Enviar mensaje */}
               <ArrowRight aria-hidden="true" className="size-5" />
             </button>
           </form>
