@@ -25,6 +25,11 @@ export default async function LoginPage({
           No encontramos una cuenta asociada a ese correo.
         </p>
       )}
+      {error === "rol" && (
+        <p role="alert" className="text-sm text-red-600">
+          Esta cuenta es de administrador. Usa el acceso de administración.
+        </p>
+      )}
 
       <form action={iniciarSesion} className="flex flex-col gap-6">
         <input
@@ -44,12 +49,7 @@ export default async function LoginPage({
       </form>
 
       <div className="flex flex-col gap-2 text-sm">
-        <Link
-          href="/registro"
-          className="text-primario focus-visible:outline-primario self-start rounded-sm hover:underline focus-visible:outline-2 focus-visible:outline-offset-2"
-        >
-          ¿No tienes cuenta? Regístrate
-        </Link>
+       
         <Link
           href="/recuperar"
           className="text-primario focus-visible:outline-primario self-start rounded-sm hover:underline focus-visible:outline-2 focus-visible:outline-offset-2"

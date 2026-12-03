@@ -12,11 +12,31 @@ export async function iniciarSesion(formulario: FormData) {
     if (!usuario) {
         redirect('/login?error=correo');
     }
-
-    const almacen = await cookies();
-    almacen.set(COOKIE_SESION, usuario.rol, { httpOnly: true, sameSite: 'lax', path: '/' });
-    redirect(`/${usuario.rol}`);
+    if (usuario.rol === 'admin') {
+        redirect('/login?error=rol');
     }
+
+    await guardarSesion(usuario.rol);
+}
+
+export async function iniciarSesionAdmin(formulario: FormData) {
+    const correo = formulario.get('correo');
+    const usuario = typeof correo === 'string' ? buscarUsuarioPorCorreo(correo) : undefined;
+    if (!usuario) {
+        redirect('/admin_login?error=correo');
+    }
+    if (usuario.rol !== 'admin') {
+        redirect('/admin_login?error=rol');
+    }
+
+    await guardarSesion(usuario.rol);
+}
+
+async function guardarSesion(rol: Rol) {
+    const almacen = await cookies();
+    almacen.set(COOKIE_SESION, rol, { httpOnly: true, sameSite: 'lax', path: '/' });
+    redirect(`/${rol}`);
+}
 
 export async function cerrarSesion() {
     const almacen = await cookies();
