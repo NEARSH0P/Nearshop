@@ -126,7 +126,7 @@ export default function Footer() {
 
         <div className="border-borde mt-12 flex flex-col gap-5 border-t py-6 sm:flex-row sm:items-center sm:justify-between">
           <p className="text-sm">
-            © {new Date().getFullYear()} NearShop · Todos los derechos reservados.
+            © 2026 NearShop · Todos los derechos reservados.
           </p>
 
           <nav aria-label="Redes sociales" className="flex items-center gap-5">
