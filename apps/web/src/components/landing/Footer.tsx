@@ -1,4 +1,4 @@
-import {
+  import {
   ArrowRight,
   Camera,
   Globe2,

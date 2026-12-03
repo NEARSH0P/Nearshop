@@ -2,14 +2,15 @@
 
 import { cookies } from 'next/headers';
 import { redirect } from 'next/navigation';
-import { buscarUsuarioPorRol, type Rol } from '@/lib/mock/usuarios';
+import { buscarUsuarioPorCorreo, buscarUsuarioPorRol, type Rol } from '@/lib/mock/usuarios';
 
 const COOKIE_SESION = 'nearshop_rol';
 
-export async function iniciarSesion( rol: string ) {
-    const usuario = buscarUsuarioPorRol(rol);
+export async function iniciarSesion(formulario: FormData) {
+    const correo = formulario.get('correo');
+    const usuario = typeof correo === 'string' ? buscarUsuarioPorCorreo(correo) : undefined;
     if (!usuario) {
-        redirect('/login');
+        redirect('/login?error=correo');
     }
 
     const almacen = await cookies();
