@@ -23,14 +23,14 @@ export default function LoginPage() {
 
       <div className="flex flex-col gap-2 text-sm">
         <Link
-          href="/recuperar"
+          href="/registro"
           className="text-primario focus-visible:outline-primario self-start rounded-sm hover:underline focus-visible:outline-2 focus-visible:outline-offset-2"
         >
           ¿No tienes cuenta? Regístrate
         </Link>
         <Link
           href="/recuperar"
-          className="text-primario focus-visible:outline-primario hover:underline focus-visible:outline-2 focus-visible:outline-offset-2"
+                    className="text-primario focus-visible:outline-primario self-start rounded-sm hover:underline focus-visible:outline-2 focus-visible:outline-offset-2"
         >
           ¿Olvidaste tu contraseña?
         </Link>
