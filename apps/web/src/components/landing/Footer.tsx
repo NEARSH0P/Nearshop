@@ -19,7 +19,7 @@ export default function Footer() {
             <div className="mt-10 flex flex-col gap-4">
               <div className="flex items-center gap-3">
                 <MapPin aria-hidden="true" className="size-6 shrink-0" />
-                <span className="text-texto">Bogotá, Colombia</span>
+                <span className="text-texto">Ibague, Colombia</span>
               </div>
 
               <div className="flex items-center gap-3">

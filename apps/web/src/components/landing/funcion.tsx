@@ -18,6 +18,12 @@ const pasos: Paso[] = [
     texto: "Elige la tienda y ve directo, sabiendo que vas a encontrar lo que buscas.",
     icono: Store,
   },
+  {
+    titulo: "Confirmar",
+    texto: "Se debe confirmar la compra antes de proceder.",
+    icono: Store,
+  },
+
 ];
 
 export default function Funcion() {
@@ -28,7 +34,7 @@ export default function Funcion() {
           <h2 className="text-3xl font-semibold md:text-5xl">¿Cómo funciona?</h2>
         </div>
 
-        <ol data-aparecer="grupo" className="grid grid-cols-1 gap-8 lg:grid-cols-3">
+        <ol data-aparecer="grupo" className="grid grid-cols-1 gap-8 lg:grid-cols-4">
           {pasos.map((paso, i) => (
             <li key={paso.titulo} className="border-borde bg-superficie rounded-lg border p-6">
               <paso.icono aria-hidden="true" className="text-texto-suave size-6" />

@@ -3,8 +3,6 @@ import { IconoLupa } from "@/components/icons";
 
 export default function Hero() {
   return (
-    // -mt-20 sube la sección detrás del Navbar (que es sticky); isolate crea una capa propia para los -z-10
-    // pb grande: deja ver la tienda debajo del buscador antes de que la foto se funda con la siguiente sección
     <section
       id="inicio"
       className="relative isolate -mt-20 flex min-h-[600px] flex-col items-center overflow-hidden px-7 pt-36 pb-32 md:min-h-[680px] md:pt-44 md:pb-36"
