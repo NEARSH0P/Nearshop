@@ -27,7 +27,7 @@ const razones: Razon[] = [
 
 export default function PorQueElegirnos() {
   return (
-    <section id="eligenos" className="w-full scroll-mt-20 px-4 py-16">
+    <section id="eligenos" className="w-full scroll-mt-20 px-7 py-16">
       <div className="mx-auto max-w-6xl">
         <div className="mb-12 text-center">
           <h2 className="text-3xl font-semibold md:text-5xl">Por qué elegirnos</h2>
@@ -37,7 +37,7 @@ export default function PorQueElegirnos() {
           {razones.map((razon) => (
             <li key={razon.titulo} className="border-borde bg-superficie rounded-lg border p-6">
               <razon.icono aria-hidden="true" className="text-texto-suave size-6" />
-              <h3 className="mt-4 text-lg font-semibold">{razon.titulo}</h3>
+              <h3 className="mt-4 text-2xl font-semibold">{razon.titulo}</h3>
               <p className="text-texto-suave mt-2">{razon.texto}</p>
             </li>
           ))}

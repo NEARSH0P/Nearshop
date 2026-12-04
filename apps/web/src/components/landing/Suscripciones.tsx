@@ -40,7 +40,7 @@ const estiloBoton =
 
 export default function Suscripciones() {
   return (
-    <section id="suscripciones" className="w-full scroll-mt-20 px-4 py-16">
+    <section id="suscripciones" className="w-full scroll-mt-20 px-7 py-16">
       <div className="mx-auto max-w-6xl">
         <div className="mb-12 text-center">
           <h2 className="text-3xl font-semibold md:text-5xl">Suscripciones</h2>
@@ -57,7 +57,7 @@ export default function Suscripciones() {
                 plan.destacado ? "border-primario" : "border-borde"
               }`}
             >
-              <h3 className={`text-lg font-semibold ${plan.destacado ? "text-primario" : ""}`}>
+              <h3 className={`text-2xl font-semibold ${plan.destacado ? "text-primario" : ""}`}>
                 {plan.nombre}
               </h3>
               <p className="mt-2 text-3xl font-semibold tabular-nums">{plan.precio}</p>
@@ -66,7 +66,7 @@ export default function Suscripciones() {
               <ul className="mt-6 flex flex-1 flex-col gap-3">
                 {plan.ventajas.map((ventaja) => (
                   <li key={ventaja} className="text-texto-suave flex items-center gap-2">
-                    <Check aria-hidden="true" className="text-primario size-4 shrink-0" />
+                    <Check aria-hidden="true" className="size-4 shrink-0" />
                     {ventaja}
                   </li>
                 ))}
