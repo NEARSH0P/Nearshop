@@ -8,12 +8,13 @@ const enlaces = [
   { href: "#servicios", texto: "Servicios" },
   { href: "#comofunciona", texto: "Como funciona" },
   { href: "#eligenos", texto: "Por qué elegirnos" },
+  { href: "#ProblemaSolucion", texto: "Problema y solución" },
   { href: "#suscripciones", texto: "Suscripciones" },
   { href: "#contacto", texto: "Contacto" },
 ];
 
 const estiloEnlace =
-  "text-texto-suave hover:text-texto focus-visible:outline-primario block rounded-sm text-sm xl:text-base transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 whitespace-nowrap";
+  "text-texto-suave hover:text-texto focus-visible:outline-primario block rounded-sm text-sm transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 whitespace-nowrap";
 
 export default function Navbar() {
   const [abierto, setAbierto] = useState(false);
@@ -35,7 +36,7 @@ export default function Navbar() {
         </Link>
 
         {/* Hijo 2 de la barra: enlaces + botones (va a la derecha) */}
-        <div className="hidden items-center gap-6 lg:flex">
+        <div className="hidden items-center gap-6 xl:flex">
           <ul className="flex gap-6">
             {enlaces.map((enlace) => (
               <li key={enlace.href}>
@@ -54,7 +55,7 @@ export default function Navbar() {
             </Link>
             <Link
               href="/registro"
-              className="bg-primario text-fondo hover:bg-primario-claro focus-visible:outline-primario rounded-sm px-4 py-2 text-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 xl:text-base"
+              className="bg-primario text-fondo hover:bg-primario-claro focus-visible:outline-primario rounded-sm px-4 py-2 text-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2"
             >
               Registrarse
             </Link>
@@ -68,7 +69,7 @@ export default function Navbar() {
           aria-expanded={abierto}
           aria-controls="menu-movil"
           aria-label={abierto ? "Cerrar menú" : "Abrir menú"}
-          className="text-texto focus-visible:outline-primario -mr-1 rounded-sm p-1 focus-visible:outline-2 lg:hidden"
+          className="text-texto focus-visible:outline-primario -mr-1 rounded-sm p-1 focus-visible:outline-2 xl:hidden"
         >
           {abierto ? <X className="size-6" /> : <Menu className="size-6" />}
         </button>
@@ -76,7 +77,7 @@ export default function Navbar() {
       {abierto && (
         <div
           id="menu-movil"
-          className="bg-superficie border-borde mt-2 rounded-md border p-4 lg:hidden"
+          className="bg-superficie border-borde mt-2 rounded-md border p-4 xl:hidden"
         >
           <ul className="flex flex-col gap-3">
             {enlaces.map((enlace) => (
