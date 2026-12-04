@@ -48,9 +48,9 @@ const publicos: Publico[] = [
 
 export default function SeccionParaQuien() {
   return (
-    <section id="paraquien" className="w-full scroll-mt-20 px-7 py-16">
+    <section id="paraquien" className="w-full scroll-mt-20 px-7 py-12">
       <div className="mx-auto max-w-6xl">
-        <div className="mb-12 text-center">
+        <div data-aparecer className="mb-12 text-center">
           <h2 className="text-3xl font-semibold md:text-5xl">¿Para quién?</h2>
           <p className="text-texto-suave mx-auto mt-2 max-w-2xl text-balance">
             NearShop conecta a quienes buscan con quienes ofrecen productos y servicios en su
@@ -58,7 +58,7 @@ export default function SeccionParaQuien() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
+        <div data-aparecer="grupo" className="grid grid-cols-1 gap-8 md:grid-cols-2">
           {publicos.map((publico) => (
             <div key={publico.titulo} className="border-borde bg-superficie rounded-lg border p-6">
               <publico.icono aria-hidden="true" className="text-texto-suave size-6" />

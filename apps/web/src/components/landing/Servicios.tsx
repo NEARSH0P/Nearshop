@@ -36,20 +36,20 @@ function Tarjeta({ servicio }: { servicio: Servicio }) {
 
 export default function Servicios() {
   return (
-    <section id="servicios" className="w-full scroll-mt-20 px-7 py-16">
+    <section id="servicios" className="w-full scroll-mt-20 px-7 py-12">
       <div className="mx-auto max-w-6xl">
-        <div className="mb-12 text-center">
+        <div data-aparecer className="mb-12 text-center">
           <h2 className="text-3xl font-semibold md:text-5xl">Servicios</h2>
           <p className="text-texto-suave mt-2">Todo lo que necesitas en un solo lugar</p>
         </div>
 
         <div className="flex flex-col gap-8">
-          <ul className="grid grid-cols-1 gap-8 md:grid-cols-2">
+          <ul data-aparecer="grupo" className="grid grid-cols-1 gap-8 md:grid-cols-2">
             {principales.map((servicio) => (
               <Tarjeta key={servicio.titulo} servicio={servicio} />
             ))}
           </ul>
-          <ul className="grid grid-cols-1 gap-8 md:grid-cols-3">
+          <ul data-aparecer="grupo" className="grid grid-cols-1 gap-8 md:grid-cols-3">
             {extras.map((servicio) => (
               <Tarjeta key={servicio.titulo} servicio={servicio} />
             ))}

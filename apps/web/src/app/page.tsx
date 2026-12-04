@@ -7,6 +7,7 @@ import SeccionParaQuien from "@/components/landing/seccion_Para_quien_Funcionali
 import Funcion from "@/components/landing/funcion";
 import PorQueElegirnos from "@/components/landing/PorQueElegirnos";
 import Suscripciones from "@/components/landing/Suscripciones";
+import AparecerAlScroll from "@/components/landing/AparecerAlScroll";
 
 export default function Home() {
   return (
@@ -22,6 +23,7 @@ export default function Home() {
         <Suscripciones />
       </main>
       <Footer />
+      <AparecerAlScroll />
     </>
   );
 }

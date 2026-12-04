@@ -40,16 +40,16 @@ const estiloBoton =
 
 export default function Suscripciones() {
   return (
-    <section id="suscripciones" className="w-full scroll-mt-20 px-7 py-16">
+    <section id="suscripciones" className="w-full scroll-mt-20 px-7 py-12">
       <div className="mx-auto max-w-6xl">
-        <div className="mb-12 text-center">
+        <div data-aparecer className="mb-12 text-center">
           <h2 className="text-3xl font-semibold md:text-5xl">Suscripciones</h2>
           <p className="text-texto-suave mx-auto mt-2 max-w-xl text-balance">
             Planes para comercios que quieren crecer. Compara y encuentra el ideal para tu negocio.
           </p>
         </div>
 
-        <ul className="grid grid-cols-1 gap-8 md:grid-cols-3">
+        <ul data-aparecer="grupo" className="grid grid-cols-1 gap-8 md:grid-cols-3">
           {planes.map((plan) => (
             <li
               key={plan.nombre}

@@ -22,13 +22,13 @@ const pasos: Paso[] = [
 
 export default function Funcion() {
   return (
-    <section id="comofunciona" className="w-full scroll-mt-20 px-7 py-16">
+    <section id="comofunciona" className="w-full scroll-mt-20 px-7 py-12">
       <div className="mx-auto max-w-6xl">
-        <div className="mb-12 text-center">
+        <div data-aparecer className="mb-12 text-center">
           <h2 className="text-3xl font-semibold md:text-5xl">¿Cómo funciona?</h2>
         </div>
 
-        <ol className="grid grid-cols-1 gap-8 md:grid-cols-3">
+        <ol data-aparecer="grupo" className="grid grid-cols-1 gap-8 md:grid-cols-3">
           {pasos.map((paso, i) => (
             <li key={paso.titulo} className="border-borde bg-superficie rounded-lg border p-6">
               <paso.icono aria-hidden="true" className="text-texto-suave size-6" />
