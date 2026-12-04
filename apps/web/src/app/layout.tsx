@@ -14,7 +14,14 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="es" className={`${inter.variable} h-full antialiased`}>
+    // motion-safe:scroll-smooth: los enlaces del menú (#servicios...) deslizan en vez de saltar,
+    // salvo si el usuario pidió reducir movimiento. data-scroll-behavior hace que Next no deslice
+    // al cambiar de página (ir a /login debe ser instantáneo)
+    <html
+      lang="es"
+      data-scroll-behavior="smooth"
+      className={`${inter.variable} h-full antialiased motion-safe:scroll-smooth`}
+    >
       <body className="bg-fondo text-texto flex min-h-full flex-col">{children}</body>
     </html>
   );

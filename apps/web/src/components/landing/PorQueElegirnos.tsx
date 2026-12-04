@@ -27,13 +27,13 @@ const razones: Razon[] = [
 
 export default function PorQueElegirnos() {
   return (
-    <section id="eligenos" className="w-full scroll-mt-20 px-7 py-16">
+    <section id="eligenos" className="w-full scroll-mt-20 px-7 py-12">
       <div className="mx-auto max-w-6xl">
-        <div className="mb-12 text-center">
+        <div data-aparecer className="mb-12 text-center">
           <h2 className="text-3xl font-semibold md:text-5xl">Por qué elegirnos</h2>
         </div>
 
-        <ul className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+        <ul data-aparecer="grupo" className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
           {razones.map((razon) => (
             <li key={razon.titulo} className="border-borde bg-superficie rounded-lg border p-6">
               <razon.icono aria-hidden="true" className="text-texto-suave size-6" />

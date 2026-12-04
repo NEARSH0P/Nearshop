@@ -7,7 +7,7 @@ const estiloRed =
 export default function Footer() {
   return (
     <footer id="contacto" className="bg-fondo text-texto-suave">
-      <div className="mx-auto max-w-6xl px-7 pt-16">
+      <div className="mx-auto max-w-6xl px-7 pt-12">
         <div className="grid gap-10 md:grid-cols-2 md:gap-16">
           <div className="pt-4">
             <h2 className="text-texto text-3xl font-semibold md:text-5xl">Contacto</h2>
