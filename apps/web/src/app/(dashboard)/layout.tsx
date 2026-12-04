@@ -1,9 +1,22 @@
+
+import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import { redirect } from "next/navigation";
 import { MenuEscritorio, MenuMovil } from "@/components/dashboard/MenuLateral";
 import { cerrarSesion, obtenerUsuario } from "@/lib/sesion";
 import Link from "next/link";
 import { IconoTienda } from "@/components/icons";
+
+export const metadata: Metadata = {
+  title: {
+    default: "Panel",
+    template: "%s | Nearshop",
+  },
+  robots: {
+    index: false,
+    follow: false,
+  },
+};
 
 export const instant = false;
 

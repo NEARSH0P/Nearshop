@@ -8,9 +8,15 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "NearShop",
-  description: "Encuentra comercios cercanos que tienen el producto que buscas.",
+  metadataBase: new URL("https://nearshop-eta.vercel.app"),
+  title: {
+    default: "Nearshop | Encuentra comercios cercanos",
+    template: "%s | Nearshop",
+  },
+  description:
+    "Encuentra comercios cercanos que tienen el producto que buscas.",
 };
+
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
