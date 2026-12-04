@@ -45,7 +45,7 @@ export default function RecuperarPage() {
       <div className="flex flex-col gap-2">
         <h1 className="text-2xl font-semibold">Recuperar contraseña</h1>
         <p className="text-texto-suave text-sm">
-          Escribe tu correo y te enviaremos un enlace para crear una contraseña nueva.
+          Escribe tu correo y te enviaremos un enlace para crear una contraseña nueva
         </p>
       </div>
 
@@ -72,7 +72,7 @@ export default function RecuperarPage() {
             type="email"
             name="correo"
             autoComplete="email"
-            placeholder="tucorreo@ejemplo.com"
+            placeholder="tu@correo.com"
             value={correo}
             error={error}
             onChange={(e) => {
@@ -86,7 +86,10 @@ export default function RecuperarPage() {
         </form>
       )}
 
-      <Link href="/login" className="text-primario self-start py-3 text-sm hover:underline">
+      <Link
+        href="/login"
+        className="text-primario focus-visible:outline-primario self-start rounded-sm py-3 text-sm hover:underline focus-visible:outline-2 focus-visible:outline-offset-2"
+      >
         Volver a iniciar sesión
       </Link>
     </div>

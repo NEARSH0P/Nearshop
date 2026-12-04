@@ -83,7 +83,7 @@ export default function RegistroClienteEmpresa() {
       <div
         role="group"
         aria-label="Tipo de cuenta"
-        className="bg-superficie border-borde grid grid-cols-2 gap-1 rounded-md border p-1"
+        className="bg-fondo border-borde grid grid-cols-2 gap-1 rounded-md border p-1"
       >
         {tipos.map((opcion) => {
           const activo = tipo === opcion.valor;
@@ -183,15 +183,27 @@ export default function RegistroClienteEmpresa() {
         </Button>
       </form>
 
-      <p className="text-texto-suave text-sm">
-        ¿Ya tienes una cuenta?{" "}
+      {/* Los mismos enlaces que el login, en el mismo orden y estilo */}
+      <div className="flex flex-col gap-2 text-sm">
         <Link
           href="/login"
-          className="text-primario focus-visible:outline-primario rounded-sm hover:underline focus-visible:outline-2 focus-visible:outline-offset-2"
+          className="text-primario focus-visible:outline-primario self-start rounded-sm hover:underline focus-visible:outline-2 focus-visible:outline-offset-2"
         >
-          Inicia sesión
+          ¿Ya tienes cuenta? Inicia sesión
         </Link>
-      </p>
+        <Link
+          href="/recuperar"
+          className="text-primario focus-visible:outline-primario self-start rounded-sm hover:underline focus-visible:outline-2 focus-visible:outline-offset-2"
+        >
+          ¿Olvidaste tu contraseña?
+        </Link>
+        <Link
+          href="/"
+          className="text-texto-suave focus-visible:outline-primario self-start rounded-sm hover:underline focus-visible:outline-2 focus-visible:outline-offset-2"
+        >
+          Volver al inicio
+        </Link>
+      </div>
     </div>
   );
 }
