@@ -22,7 +22,7 @@ export function Input({ label, error, accion, id, className = "", ...props }: In
           id={inputId}
           aria-invalid={error ? true : undefined}
           aria-describedby={error ? errorId : undefined}
-          className={`bg-superficie text-texto placeholder:text-texto-suave focus-visible:outline-primario w-full rounded-md border px-3 py-2 text-base focus-visible:outline-2 focus-visible:outline-offset-2 ${error ? "border-error" : "border-borde"} ${accion ? "pr-11" : ""} ${className}`}
+          className={`bg-superficie-alta text-texto placeholder:text-texto-suave focus-visible:outline-primario w-full rounded-md border px-3 py-2 text-base focus-visible:outline-2 focus-visible:outline-offset-2 ${error ? "border-error" : "border-borde"} ${accion ? "pr-11" : ""} ${className}`}
           {...props}
         />
         {accion && (
