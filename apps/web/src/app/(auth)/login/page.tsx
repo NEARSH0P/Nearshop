@@ -1,9 +1,16 @@
+import type { Metadata } from "next";
 import { iniciarSesion } from "@/lib/sesion";
 import { Button } from "@/components/ui/Button";
 import { Alert } from "@/components/ui/Alert";
 import { Input } from "@/components/ui/Input";
 import { PasswordInput } from "@/components/ui/PasswordInput";
 import Link from "next/link";
+
+export const metadata: Metadata = {
+  title: "Iniciar sesión",
+  description:
+    "Inicia sesión en Nearshop para descubrir comercios y productos cercanos.",
+};
 
 export const instant = false;
 
