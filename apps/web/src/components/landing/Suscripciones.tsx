@@ -49,7 +49,7 @@ export default function Suscripciones() {
           </p>
         </div>
 
-        <ul data-aparecer="grupo" className="grid grid-cols-1 gap-8 md:grid-cols-3">
+        <ul data-aparecer="grupo" className="grid grid-cols-1 gap-8 lg:grid-cols-3">
           {planes.map((plan) => (
             <li
               key={plan.nombre}

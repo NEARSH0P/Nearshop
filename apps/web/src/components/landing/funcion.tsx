@@ -28,7 +28,7 @@ export default function Funcion() {
           <h2 className="text-3xl font-semibold md:text-5xl">¿Cómo funciona?</h2>
         </div>
 
-        <ol data-aparecer="grupo" className="grid grid-cols-1 gap-8 md:grid-cols-3">
+        <ol data-aparecer="grupo" className="grid grid-cols-1 gap-8 lg:grid-cols-3">
           {pasos.map((paso, i) => (
             <li key={paso.titulo} className="border-borde bg-superficie rounded-lg border p-6">
               <paso.icono aria-hidden="true" className="text-texto-suave size-6" />

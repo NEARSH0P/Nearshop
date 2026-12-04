@@ -55,7 +55,8 @@ export default function Footer() {
               />
             </div>
 
-            <div className="grid gap-4 sm:grid-cols-2">
+            {/* En tableta el formulario ocupa media pantalla: ahí los campos van uno debajo del otro */}
+            <div className="grid gap-4 sm:grid-cols-2 md:grid-cols-1 lg:grid-cols-2">
               <div>
                 <label htmlFor="contacto-email" className="mb-2 block text-sm">
                   Correo electrónico
