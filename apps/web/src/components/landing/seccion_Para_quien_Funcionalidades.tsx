@@ -1,63 +1,82 @@
-import { Search, BookMarked } from "lucide-react";
+import { Check, Store, User, type LucideIcon } from "lucide-react";
+
+type Ventaja = { titulo: string; texto: string };
+type Publico = { titulo: string; icono: LucideIcon; ventajas: Ventaja[] };
+
+const publicos: Publico[] = [
+  {
+    titulo: "Para clientes",
+    icono: User,
+    ventajas: [
+      {
+        titulo: "Encuentra comercios cerca",
+        texto:
+          "Descubre tiendas y negocios a tu alrededor, compara precios y productos, y elige la mejor opción sin perder tiempo.",
+      },
+      {
+        titulo: "Saber si tienen el producto",
+        texto:
+          "Consulta el inventario antes de salir de casa, sin viajes innecesarios y con la seguridad de encontrar lo que buscas.",
+      },
+      {
+        titulo: "Ahorra tiempo y dinero",
+        texto: "Compara precios y encuentra ofertas locales para que tu presupuesto rinda más.",
+      },
+    ],
+  },
+  {
+    titulo: "Para comercios",
+    icono: Store,
+    ventajas: [
+      {
+        titulo: "Más visibilidad",
+        texto:
+          "Llega a más clientes de tu zona, aumenta tus ventas y fortalece tu presencia en la comunidad.",
+      },
+      {
+        titulo: "Catálogo en línea",
+        texto:
+          "Muestra tus productos y servicios en línea para que los clientes conozcan tu oferta antes de visitarte.",
+      },
+      {
+        titulo: "POS",
+        texto: "Gestiona tus ventas de manera sencilla.",
+      },
+    ],
+  },
+];
 
 export default function SeccionParaQuien() {
   return (
-    <section id="" className="w-full scroll-mt-20 px-4 py-16">
+    <section id="paraquien" className="w-full scroll-mt-20 px-7 py-16">
       <div className="mx-auto max-w-6xl">
-        {/* Encabezado de la sección */}
-        <div className="mb-12 gap-4 text-center">
-          <h2 className="text-3xl font-semibold md:text-5xl">¿Para quien?</h2>
-          <p className="text-texto-suave mt-2">
-            Nuestra plataforma conecta a quienes buscan con quienes ofrecen productos y servicios en
-            su comunidad, facilitando la compra y venta local desde la comodidad de casa
+        <div className="mb-12 text-center">
+          <h2 className="text-3xl font-semibold md:text-5xl">¿Para quién?</h2>
+          <p className="text-texto-suave mx-auto mt-2 max-w-2xl text-balance">
+            NearShop conecta a quienes buscan con quienes ofrecen productos y servicios en su
+            comunidad
           </p>
         </div>
 
-        {/* Contenido principal (ejemplo en 2 columnas o tarjetas) */}
         <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
-          <div className="border-borde bg-superficie rounded-lg border p-6">
-            <Search className="text-texto-suave size-6 shrink-0" />
+          {publicos.map((publico) => (
+            <div key={publico.titulo} className="border-borde bg-superficie rounded-lg border p-6">
+              <publico.icono aria-hidden="true" className="text-texto-suave size-6" />
+              <h3 className="mt-4 text-2xl font-semibold">{publico.titulo}</h3>
 
-            <h3 className="mt-4 text-2xl font-semibold">Para clientes</h3>
-            <h1 className="text-texto mt-3 text-lg font-semibold">✔️ Encuentra comercios serca</h1>
-            <p className="text-texto mt-3 text-lg">
-              Descubre tiendas y negocios a tu alrededor, compara precios y productos, y elige la
-              mejor opción sin perder tiempo
-            </p>
-            <h1 className="text-texto mt-3 text-lg font-semibold">
-              ✔️ Saber si tienen el producto
-            </h1>
-            <p className="text-texto mt-3 text-lg">
-              Consulta el inventario y disponibilidad antes de salir de casa, evitando viajes
-              innecesarios y asegurando que encuentres lo que buscas
-            </p>
-            <h1 className="text-texto mt-3 text-lg font-semibold">✔️ Ahorra tiempo y dinero</h1>
-            <p className="text-texto mt-3 text-lg">
-              Compara precios y encuentra ofertas locales, optimizando tus compras y maximizando tu
-              presupuesto
-            </p>
-          </div>
-
-          <div className="border-borde bg-superficie rounded-lg border p-6">
-            <BookMarked className="text-texto-suave size-6 shrink-0" />
-
-            <h3 className="mt-4 text-2xl font-semibold">Para comercios</h3>
-
-            <h1 className="text-texto mt-3 text-lg font-semibold">Mas visivilidad</h1>
-            <p className="text-texto mt-3 text-lg">
-              llega a más clientes potenciales en tu área, aumentando tus ventas y fortaleciendo tu
-              presencia en la comunidad
-            </p>
-            <h1 className="text-texto mt-3 text-lg font-semibold">✔️ Catalogo en linea</h1>
-            <p className="text-texto mt-3 text-lg">
-              Muestra tus productos y servicios en línea, permitiendo a los clientes explorar tu
-              oferta antes de visitar tu tienda
-            </p>
-            <h1 className="text-texto mt-3 text-lg font-semibold">✔️ POS</h1>
-            <p className="text-texto mt-3 text-lg">
-              gestiona tus ventas de manera sencilla y eficiente
-            </p>
-          </div>
+              <ul className="mt-6 flex flex-col gap-5">
+                {publico.ventajas.map((ventaja) => (
+                  <li key={ventaja.titulo} className="flex gap-3">
+                    <Check aria-hidden="true" className="text-texto-suave mt-0.5 size-5 shrink-0" />
+                    <div>
+                      <p className="font-semibold">{ventaja.titulo}</p>
+                      <p className="text-texto-suave mt-1">{ventaja.texto}</p>
+                    </div>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
         </div>
       </div>
     </section>

@@ -5,6 +5,9 @@ import Footer from "@/components/landing/Footer";
 import Servicios from "@/components/landing/Servicios";
 import SeccionParaQuien from "@/components/landing/seccion_Para_quien_Funcionalidades";
 import Funcion from "@/components/landing/funcion";
+import PorQueElegirnos from "@/components/landing/PorQueElegirnos";
+import Suscripciones from "@/components/landing/Suscripciones";
+
 export default function Home() {
   return (
     <>
@@ -15,6 +18,8 @@ export default function Home() {
         <Funcion />
         <Problema_Solucion />
         <SeccionParaQuien />
+        <PorQueElegirnos />
+        <Suscripciones />
       </main>
       <Footer />
     </>

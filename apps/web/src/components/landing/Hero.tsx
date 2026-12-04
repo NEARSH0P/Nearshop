@@ -6,7 +6,10 @@ export default function Hero() {
       id="inicio"
       className="mx-auto mt-12 flex w-full max-w-6xl flex-col items-center px-7 text-center md:mt-28"
     >
-      <p className="text-primario text-sm font-semibold">Tu barrio, a un clic</p>
+      <p className="text-primario flex items-center gap-2 text-sm font-semibold">
+        <span aria-hidden="true" className="bg-primario size-1.5 rounded-full" />
+        Tu barrio, a un clic
+      </p>
 
       <h1 className="mt-3 max-w-2xl text-3xl font-semibold text-balance md:text-5xl md:tracking-tight">
         Encuentra productos y negocios cerca de ti

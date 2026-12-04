@@ -1,27 +1,33 @@
-import { ArrowRight, Camera, Globe2, Mail, MapPin, UsersRound } from "lucide-react";
-import Link from "next/link";
+import { ArrowRight, Mail, MapPin } from "lucide-react";
+import { IconoFacebook, IconoInstagram } from "@/components/icons";
+
+const estiloRed =
+  "hover:text-texto focus-visible:outline-primario rounded-sm transition-colors focus-visible:outline-2 focus-visible:outline-offset-4";
 
 export default function Footer() {
   return (
     <footer id="contacto" className="bg-fondo text-texto-suave">
-      <div className="mx-auto max-w-6xl px-7 pt-14">
+      <div className="mx-auto max-w-6xl px-7 pt-16">
         <div className="grid gap-10 md:grid-cols-2 md:gap-16">
           <div className="pt-4">
-            <h2 className="text-texto text-3xl font-semibold">Contacto</h2>
+            <h2 className="text-texto text-3xl font-semibold md:text-5xl">Contacto</h2>
 
             <p className="mt-4 max-w-md text-base text-balance md:text-lg">
               Cuéntanos qué necesitas. Estamos aquí para ayudarte a conectar con el comercio local.
             </p>
 
-            <div className="mt-10 flex flex-col gap-5">
-              <div className="flex items-center gap-4">
-                <MapPin aria-hidden="true" className="text-primario-claro size-6 shrink-0" />
+            <div className="mt-10 flex flex-col gap-4">
+              <div className="flex items-center gap-3">
+                <MapPin aria-hidden="true" className="size-6 shrink-0" />
                 <span className="text-texto">Bogotá, Colombia</span>
               </div>
 
-              <div className="flex items-center gap-4">
-                <Mail aria-hidden="true" className="text-primario-claro size-6 shrink-0" />
-                <a href="mailto:info@nearshop.com" className="hover:text-texto hover:underline">
+              <div className="flex items-center gap-3">
+                <Mail aria-hidden="true" className="size-6 shrink-0" />
+                <a
+                  href="mailto:info@nearshop.com"
+                  className="hover:text-texto focus-visible:outline-primario rounded-sm hover:underline focus-visible:outline-2 focus-visible:outline-offset-4"
+                >
                   Escríbenos a info@nearshop.com
                 </a>
               </div>
@@ -96,7 +102,7 @@ export default function Footer() {
 
             <button
               type="submit"
-              className="bg-primario text-fondo hover:bg-primario-claro mt-1 flex items-center justify-center gap-3 rounded-md px-5 py-3 font-semibold transition-colors"
+              className="bg-primario text-fondo hover:bg-primario-claro focus-visible:outline-primario mt-1 flex items-center justify-center gap-2 rounded-md px-5 py-3 font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2"
             >
               Enviar mensaje
               <ArrowRight aria-hidden="true" className="size-5" />
@@ -105,30 +111,15 @@ export default function Footer() {
         </div>
 
         <div className="border-borde mt-12 flex flex-col gap-5 border-t py-6 sm:flex-row sm:items-center sm:justify-between">
-          <p className="text-sm">© 2026 NearShop · Todos los derechos reservados.</p>
+          <p className="text-sm">© 2026 NearShop · Del barrio, para ti</p>
 
           <nav aria-label="Redes sociales" className="flex items-center gap-5">
-            <a
-              href="https://www.instagram.com/"
-              aria-label="Instagram"
-              className="hover:text-primario-claro transition-colors"
-            >
-              <Camera aria-hidden="true" className="size-6" />
+            <a href="https://www.instagram.com/" aria-label="Instagram" className={estiloRed}>
+              <IconoInstagram className="size-6" />
             </a>
-            <a
-              href="https://www.facebook.com/"
-              aria-label="Facebook"
-              className="hover:text-primario-claro transition-colors"
-            >
-              <UsersRound aria-hidden="true" className="size-6" />
+            <a href="https://www.facebook.com/" aria-label="Facebook" className={estiloRed}>
+              <IconoFacebook className="size-6" />
             </a>
-            <Link
-              href="/"
-              aria-label="Sitio web de NearShop"
-              className="hover:text-primario-claro transition-colors"
-            >
-              <Globe2 aria-hidden="true" className="size-6" />
-            </Link>
           </nav>
         </div>
       </div>
